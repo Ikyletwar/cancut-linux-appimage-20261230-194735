@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=CanCut
+GenericName=Video Editor
+Comment=Editor video desktop CanCut
+Exec=cancut %F
+Icon=cancut
+Terminal=false
+Categories=AudioVideo;Video;AudioVideoEditing;
+StartupWMClass=cancut
+MimeType=video/mp4;video/mpeg;video/quicktime;video/x-matroska;audio/mpeg;audio/wav;image/png;image/jpeg;

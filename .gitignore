@@ -1,0 +1,16 @@
+# Hasil build dan bahan besar; bahan diambil dari rilis GitHub oleh alat/bahan.py.
+/target/
+/AppDir/
+/dist/
+/vendor/
+# Kunci rilis: jangan pernah diunggah.
+/rahasia/
+.env
+.env.*
+client_secret*.json
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.pem
+__pycache__/
