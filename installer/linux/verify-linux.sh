@@ -10,7 +10,7 @@ command -v rustc >/dev/null 2>&1 || fail "rustc tidak tersedia."
 META_FILE="$(mktemp)"
 trap 'rm -f "$META_FILE"' EXIT
 
-cargo metadata --locked --format-version 1 --filter-platform x86_64-unknown-linux-gnu > "$META_FILE"
+cargo metadata --format-version 1 --filter-platform x86_64-unknown-linux-gnu > "$META_FILE"
 
 python3 - "$META_FILE" <<'PY'
 import json, sys
